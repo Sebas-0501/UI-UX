@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Principios de UI/UX</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Principios de UI/UX</h1>
+    <nav class="navegacion" aria-label="Principal">
+      <ul>
+        <li><a href="#introduccion">Introducción</a></li>
+        <li><a href="#principios">Principios</a></li>
+        <li><a href="#checklist">Checklist</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="introduccion" class="seccion">
+      <h2>Introducción</h2>
+      <p>La experiencia de usuario (UX) describe cómo se siente una persona al usar un producto. La interfaz de usuario (UI) es el conjunto de elementos con los que interactúa: botones, textos, colores y formularios.</p>
+    </section>
+
+    <section id="principios" class="seccion">
+      <h2>Principios básicos</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <h3>Claridad</h3>
+          <p>El usuario debe entender qué hacer en cada pantalla sin esfuerzo.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Consistencia</h3>
+          <p>Los mismos elementos deben comportarse igual en todo el sitio.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Retroalimentación</h3>
+          <p>El sistema debe confirmar cada acción importante del usuario.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Accesibilidad</h3>
+          <p>El contenido debe poder usarse con distintos dispositivos y capacidades.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="checklist" class="seccion">
+      <h2>Checklist de evaluación</h2>
+      <ul class="lista-verificacion">
+        <li><label><input type="checkbox"> La navegación es visible y consistente.</label></li>
+        <li><label><input type="checkbox"> El texto tiene contraste suficiente con el fondo.</label></li>
+        <li><label><input type="checkbox"> Los botones responden de forma visible al usarlos.</label></li>
+        <li><label><input type="checkbox"> La página se ve bien en pantallas pequeñas.</label></li>
+      </ul>
+      <p id="progreso" class="progreso">Marcados: 0 de 4</p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Sitio de práctica para Programación Web I.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
